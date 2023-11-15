@@ -5,7 +5,7 @@ El método establece lo siguiente:
 
 En ella:
 
-**-f(x) es llamado el integrand**
+**-f(x) es llamado el integrando**
 
 **-a = es el límite inferior de integración**
 
