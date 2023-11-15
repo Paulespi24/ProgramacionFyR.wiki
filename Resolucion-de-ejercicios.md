@@ -126,7 +126,7 @@ println("El error en la aproximación es: " + errorExponencial)
 //Import para raiz cuadrada
 import scala.math.sqrt
 // Definición de la función a integrar
-val f6: Double => Double = x => 1.0 / (sqrt(x) - 1)
+val f6: Double => Double = x => 1.0 / (sqrt(x - 1))
 // Nuevos límites de integración
 val a6 = 2.0
 val b6 = 3.0
