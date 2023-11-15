@@ -13,5 +13,10 @@ En ella:
 
 Cabe recalcar que existe otra regla conocida como **La Regla de 3/8 de Simpson**, la cual podría ser explorada en el futuro
 
+[**Introducción**](https://github.com/Paulespi24/ProgramacionFyR/wiki/CONSULTA-PROGRAMACION-FUNCIONAL-Y-REACTIVA)
+
+[**Resolucion de Ejercicios**](https://github.com/Paulespi24/ProgramacionFyR/wiki/Resolucion-de-ejercicios)
+
+
 
 
