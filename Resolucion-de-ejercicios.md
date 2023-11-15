@@ -164,3 +164,8 @@ val error7 = calcularError(valorEsperado7, resultado7)
 println("El resultado de la nueva integral definida es: " + resultado7)
 println("El error en la aproximación es: " + error7)
 ```
+
+
+[**Introducción**](https://github.com/Paulespi24/ProgramacionFyR/wiki/CONSULTA-PROGRAMACION-FUNCIONAL-Y-REACTIVA)
+
+[**Metodo de Simpson**](https://github.com/Paulespi24/ProgramacionFyR/wiki/Introduccion-al-Metodo-de-Simpson-1-3)
